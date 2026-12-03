@@ -2,6 +2,13 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+### [1.0.14](https://github.com/tomatobybike/md-structure/compare/v1.0.13...v1.0.14) (2026-12-03)
+
+
+### Bug Fixes
+
+* **cli:** fix module mapping, json output and dry-run ([9b35371](https://github.com/tomatobybike/md-structure/commit/9b353711c6e7c1ba38f75bf9478bfe151da7d10f))
+
 ### [1.0.13](https://github.com/tomatobybike/md-structure/compare/v1.0.12...v1.0.13) (2026-04-20)
 
 
