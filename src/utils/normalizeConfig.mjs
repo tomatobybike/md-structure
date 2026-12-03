@@ -97,6 +97,7 @@ export function normalizeConfig(raw = {}) {
 
     clipboard: Boolean(raw.clipboard),
     stdout: Boolean(raw.stdout),
+    json: Boolean(raw.json),
 
     only,
     exclude: normalizeList(raw.exclude, CONFIG_DEFAULTS.exclude),

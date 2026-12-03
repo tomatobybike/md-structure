@@ -49,6 +49,7 @@ program
   .command('generate')
   .description('Generate structure markdown')
   .option('--dry-run', 'preview result without writing files')
+  .option('--json', 'output result as JSON')
   .option('-s,--stdout', 'output result to stdout instead of file')
   .option('-r, --root <dir>', 'root directory', '.')
   .option('-d, --depth <number>', 'max depth', (v) => parseInt(v, 10), Infinity)

@@ -63,7 +63,7 @@ export async function runGenerate(cliOptions) {
         logger.success('Structure copied to clipboard')
         return
       }
-      logger.info(renderDryRun(result))
+      process.stdout.write(`${renderDryRun(result)}\n`)
       return
     }
 
