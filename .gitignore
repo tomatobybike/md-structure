@@ -48,5 +48,8 @@ md-structure.config.json
 
 STRUCTURE.md
 
+# Release pending state
+.release-pending.json
+
 # Miscellaneous
 *.tgz
